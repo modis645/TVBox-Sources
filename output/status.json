@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-26 06:12:58",
+  "update_time": "2026-12-26 15:50:22",
   "sources": [
     "IPTV4 主源(带台标EPG)",
     "IPTV4 TXT(备份)",
@@ -18,17 +18,17 @@
     "gitee xxy002 直播源",
     "iptv-org 全球索引(港澳台+大陆)"
   ],
-  "crawled": 3025,
-  "dedup": 2245,
+  "crawled": 3006,
+  "dedup": 2235,
   "upstream": {
     "enabled": true,
     "repo": "primary-upstream",
     "file": "tv/iptv4.m3u",
     "ok": true,
-    "sha": "267999fbf5a7",
-    "commit_time": "2026-12-25T22:06:20Z",
-    "message": "更新IPTV4/IPTV6最新可用直播源by198(iptvfind) 2026-12-26 06:06:20",
-    "lag_minutes": 6
+    "sha": "c60184e1c7cc",
+    "commit_time": "2026-12-26T04:09:14Z",
+    "message": "更新IPTV4/IPTV6最新可用直播源by198(iptvfind) 2026-12-26 12:09:14",
+    "lag_minutes": 221
   },
   "alias": {
     "enabled": true,
@@ -38,9 +38,9 @@
   "epg": [
     {
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
-      "ok": false,
-      "status": 503,
-      "type": "text/html; charset=utf-8",
+      "ok": true,
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
       "xml": true
     },
     {
@@ -58,15 +58,15 @@
       "xml": true
     }
   ],
-  "http_ok": 817,
-  "passed": 507,
-  "dead": 1428,
+  "http_ok": 911,
+  "passed": 579,
+  "dead": 1324,
   "groups": 10,
-  "avg_latency_ms": 726,
+  "avg_latency_ms": 857,
   "keyword_blocked": 0,
   "dup_urls": 0,
-  "channels": 258,
-  "redundant_channels": 291,
-  "cross_group_copies": 42,
+  "channels": 257,
+  "redundant_channels": 382,
+  "cross_group_copies": 60,
   "multi_group": true
 }
